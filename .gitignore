@@ -1,0 +1,35 @@
+# Build artifacts
+/build/
+*.o
+*.d
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.exe
+/examples/fus_lcd_hpsurry/analysis/zprofile
+/examples/fus_lcd_hpsurry/analysis/droplet
+/examples/fus_lcd_hpsurry/analysis/remd_export
+/examples/fus_lcd_hpsurry/analysis/dump_frame
+
+# Runtime outputs (the example inputs below are kept)
+out/
+*.ptraj
+*.pstat
+*.pmodel
+!examples/fus_lcd_hpsurry/systems/*/system.pmodel
+*.pmodel.json
+restart.bin
+remd_manifest.json
+run_config.json
+prometheus.log
+session.log
+crash_dump.log
+
+# Python and editor noise
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/

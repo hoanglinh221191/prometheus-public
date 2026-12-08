@@ -1,0 +1,20 @@
+{
+  "format": "PROMETHEUS_CV_ANALYSIS_SUMMARY",
+  "cv_energy_source": "potential",
+  "replicas": 24,
+  "production_samples_selected": 4800624,
+  "mbar_converged": true,
+  "mbar_iterations": 91,
+  "mbar_residual": 6.9135939018421076e-09,
+  "mbar_best_residual": 6.9135939018421076e-09,
+  "mbar_min_adjacent_overlap": 0.2684720055213472,
+  "mbar_peak_temperature_k": 321.356783919598,
+  "mbar_peak_heat_capacity_kjmol_per_k": 368.93611276040053,
+  "mbar_peak_on_ladder_edge": false,
+  "direct_peak_temperature_k": 315.6452759776559,
+  "direct_peak_heat_capacity_kjmol_per_k": 309.00394756235539,
+  "block_mbar_runs": 8,
+  "block_peak_temperature_mean_k": 318.89447236180905,
+  "block_peak_temperature_stderr_k": 1.3170000106510418,
+  "warning_count": 0
+}

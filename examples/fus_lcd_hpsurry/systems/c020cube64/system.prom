@@ -1,0 +1,33 @@
+# c020cube64: FUS LCD (1-163), 64 chains, 20.0 mg/mL, HPS-Urry (Regy 2021), dilute branch in a cubic box of half the volume of c020cube (droplet start)
+# Predicted binodal crossing from the c172 rerun coexistence curve: 315.9 K.
+[forcefield]
+param_file=../../forcefield/hps_urry_regy2021_rc2.pff
+
+[system]
+name=fus_lcd_c020cube64_hpsurry
+bond_k=8368.0
+bond_r0_nm=0.38
+box_x_nm=45.014667
+box_y_nm=45.014667
+box_z_nm=45.014667
+
+[packing]
+# slab_grid with equal margins on x, y and z: chains packed in a 17.32 nm cube at the centre
+chain_builder=zigzag
+placement_mode=slab_grid
+chain_margin_nm=1.0
+grid_margin_nm=13.844942
+random_rotate=false
+jitter_nm=0.05
+slab_thickness_nm=45.014667
+slab_center_z_nm=22.507333
+minimization_steps=6000
+minimization_max_displacement_nm=0.01
+minimization_force_tolerance=500.0
+overlap_scale=0.9
+packing_retry_limit=20000
+
+[species]
+name=fus_lcd
+sequence=MASNDYTQQATQSYGAYPTQPGQGYSQQSSQPYGQQSYSGYSQSTDTSGYGQSSYSSYGQSQNSYGTQSTPQGYGSTGGYGSSQSSQSSYGQQSSYPGYGQQPAPSSTSGSYGSSSQSSSYGQPQSGSYSQQPSYGGQQQSYGQQQSYNPPQGYGQQNQYNSS
+chain_count=64

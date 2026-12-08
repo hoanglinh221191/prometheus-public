@@ -1,0 +1,20 @@
+PROMETHEUS MBAR
+converged=yes
+finite=yes
+used_bar=no
+stalled=no
+solver_mode=residual_fixed_point+line_search+anderson_diis
+residual_definition=max_abs_Nk_minus_sum_Wnk_over_total_samples
+iterations=221
+max_iterations=10000
+tolerance=1e-08
+residual=9.7022846684791507e-09
+best_residual=9.7022846684791507e-09
+max_abs_residual=0.029165300568280372
+fixed_point_step=3.5708455925487215e-07
+bootstraps_completed=0
+bootstraps_skipped=0
+elapsed_seconds=672.51571339999998
+min_adjacent_overlap=0.15913993789599823
+peak_temperature_k=310.7035175879397
+peak_heat_capacity_kjmol_per_k=756.07663437376311

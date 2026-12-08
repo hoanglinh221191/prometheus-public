@@ -1,0 +1,48 @@
+# c020cube64: FUS LCD 64 chains, 20.0 mg/mL, cubic box 45.0147 nm, HPS-Urry rc2, central-cluster start.
+# REMD 24 slots 280-345 K, exchange every 2 ps, 10 fs BAOAB, gamma 0.1 / ps (1 / ps in the
+# 1 ns warmup), Maxwell-Boltzmann start after the default run-start minimization.
+# Output: positions every 400 ps, thermo every 4 ps, checkpoint every 2 ns.
+-run
+
+-model=./system.pmodel
+-out=out
+-log=prometheus.log
+-traj=traj.ptraj
+-restart=restart.bin
+-stat=stat.pstat
+-global-stat=remd_global.pstat
+
+-replicas=24
+-iterations=500000
+-steps=200
+-tmin=280.0
+-tmax=345.0
+
+-timestep-fs=10.0
+-collision-rate-ps=0.1
+-warmup=100000
+-warmup-collision-rate-ps=1.0
+-initial-velocities=maxwell-boltzmann
+-md-fast-mode=auto
+-force-accumulation=local-full
+-reduction-policy=full
+-force-buffer-touch-threshold=0.65
+-pairlist-mode=auto
+-pairlist-skin-nm=0.50
+-debye-exp=auto
+-finite-check-interval-steps=1000
+-checkpoint-steps=200000
+-traj-interval-steps=40000
+-stat-interval-steps=400
+-status-log-interval-steps=1000
+
+-threads=192
+-threads-per-replica=8
+-active-replicas=24
+-pin-threads
+-first-touch
+-placement=numa
+-platform=amd-epyc
+-simd=prefer_avx512
+
+-seed=20261027

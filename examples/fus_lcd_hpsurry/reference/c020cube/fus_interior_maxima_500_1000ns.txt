@@ -1,0 +1,3 @@
+ripple A = 67.54; interior maxima of the smoothed curve with prominence >= 1 A:
+  T  301.9 K  Cv  464.9  prominence  1.53 A  rung 8 D 4.93 B 1.67  BC 0.315/0.318  blocks: 300.3 301.6 - 302.2 300.3
+  T  310.7 K  Cv  536.5  prominence  3.66 A  rung 11 D 6.28 B 2.13  BC 0.260/0.298  blocks: 310.7 310.7 310.4 310.4 310.4

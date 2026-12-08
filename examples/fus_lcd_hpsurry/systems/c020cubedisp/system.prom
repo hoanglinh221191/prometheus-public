@@ -1,0 +1,30 @@
+# c020cubedisp: FUS LCD (1-163), 128 chains, 20.0 mg/mL, HPS-Urry (Regy 2021), dilute branch in a cubic box (dispersed start)
+# Predicted binodal crossing from the c172 rerun coexistence curve: 315.9 K.
+[forcefield]
+param_file=../../forcefield/hps_urry_regy2021_rc2.pff
+
+[system]
+name=fus_lcd_c020cubedisp_hpsurry
+bond_k=8368.0
+bond_r0_nm=0.38
+box_x_nm=56.714926
+box_y_nm=56.714926
+box_z_nm=56.714926
+
+[packing]
+# random: chain centres uniform in the cube, random orientations; a centre closer than 0.8 (r1 + r2) + 1 nm to a placed chain is drawn again (r = enclosing radius of a chain)
+chain_builder=zigzag
+placement_mode=random
+chain_margin_nm=1.0
+random_rotate=true
+jitter_nm=0.05
+minimization_steps=6000
+minimization_max_displacement_nm=0.01
+minimization_force_tolerance=500.0
+overlap_scale=0.9
+packing_retry_limit=20000
+
+[species]
+name=fus_lcd
+sequence=MASNDYTQQATQSYGAYPTQPGQGYSQQSSQPYGQQSYSGYSQSTDTSGYGQSSYSSYGQSQNSYGTQSTPQGYGSTGGYGSSQSSQSSYGQQSSYPGYGQQPAPSSTSGSYGSSSQSSSYGQPQSGSYSQQPSYGGQQQSYGQQQSYNPPQGYGQQNQYNSS
+chain_count=128

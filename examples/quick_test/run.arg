@@ -1,0 +1,37 @@
+# Quick test: a short temperature-REMD run of the 64-chain FUS LCD model of the paper (c020cube64), small enough
+# for a workstation. 4 replicas, 290-320 K (geometric), 10 fs steps, exchange attempts every 1 ps, 1,000 warmup
+# steps at 1 / ps and 25 ps of production at 0.1 / ps. Run it from this directory:
+#     ../../build/bin/prometheus -a run.arg
+# It checks the build and the workflow; 25 ps says nothing about the physics.
+-run
+
+-model=../fus_lcd_hpsurry/systems/c020cube64/system.pmodel
+-out=out
+-log=prometheus.log
+-traj=traj.ptraj
+-restart=restart.bin
+-stat=stat.pstat
+-global-stat=remd_global.pstat
+
+-replicas=4
+-iterations=25
+-steps=100
+-tmin=290.0
+-tmax=320.0
+
+-timestep-fs=10.0
+-collision-rate-ps=0.1
+-warmup=1000
+-warmup-collision-rate-ps=1.0
+-initial-velocities=maxwell-boltzmann
+-pairlist-skin-nm=0.50
+
+-checkpoint-steps=1000
+-traj-interval-steps=500
+-stat-interval-steps=100
+
+-threads=4
+-threads-per-replica=1
+-active-replicas=4
+
+-seed=20261208

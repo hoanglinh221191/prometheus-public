@@ -1,0 +1,49 @@
+# c172: FUS LCD 128 chains, 171.7 mg/mL, box 20 x 20 x 53.1373 nm, HPS-Urry rc2.
+# REMD 24 slots 290-370 K, exchange every 2 ps, 10 fs BAOAB, gamma 0.1 / ps (1 / ps in the
+# 0.1 ns warmup), Maxwell-Boltzmann start from the relaxed model, no minimization.
+# Output: positions every 200 ps, thermo every 4 ps, checkpoint every 2 ns.
+-run
+
+-model=./system.pmodel
+-out=out
+-log=prometheus.log
+-traj=traj.ptraj
+-restart=restart.bin
+-stat=stat.pstat
+-global-stat=remd_global.pstat
+
+-replicas=24
+-iterations=500000
+-steps=200
+-tmin=290.0
+-tmax=370.0
+
+-timestep-fs=10.0
+-collision-rate-ps=0.1
+-warmup=10000
+-warmup-collision-rate-ps=1.0
+-initial-velocities=maxwell-boltzmann
+-minimize-steps=0
+-md-fast-mode=auto
+-force-accumulation=local-full
+-reduction-policy=full
+-force-buffer-touch-threshold=0.65
+-pairlist-mode=auto
+-pairlist-skin-nm=0.50
+-debye-exp=auto
+-finite-check-interval-steps=1000
+-checkpoint-steps=200000
+-traj-interval-steps=20000
+-stat-interval-steps=400
+-status-log-interval-steps=1000
+
+-threads=192
+-threads-per-replica=8
+-active-replicas=24
+-pin-threads
+-first-touch
+-placement=numa
+-platform=amd-epyc
+-simd=prefer_avx512
+
+-seed=20261016
