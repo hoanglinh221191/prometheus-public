@@ -1,5 +1,7 @@
 # PROMETHEUS
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24972350.svg)](https://doi.org/10.5281/zenodo.24972350)
+
 **P**arallel **R**eplica-exchange **O**ptimized **M**olecular **E**ngine for **TH**ermodynamics of **U**nstructured
 **S**ystems: temperature replica-exchange molecular dynamics of residue-level (one bead per residue) models of
 disordered proteins and their condensates, with the heat capacity computed by MBAR.
@@ -89,7 +91,9 @@ Its [README](examples/fus_lcd_hpsurry/README.md) gives the details.
 
 ## Citation
 
-If you use PROMETHEUS, please cite the paper above and the software release (`CITATION.cff`).
+If you use PROMETHEUS, please cite the paper above and the software release (`CITATION.cff`): PROMETHEUS 0.1.0,
+Zenodo, [doi:10.5281/zenodo.24972350](https://doi.org/10.5281/zenodo.24972350). The DOI
+[10.5281/zenodo.24972349](https://doi.org/10.5281/zenodo.24972349) always resolves to the latest release.
 
 ## License
 

@@ -23,9 +23,7 @@ out/
 restart.bin
 remd_manifest.json
 run_config.json
-prometheus.log
-session.log
-crash_dump.log
+*.log
 
 # Python and editor noise
 __pycache__/

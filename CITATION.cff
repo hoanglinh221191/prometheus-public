@@ -3,6 +3,7 @@ message: "If you use PROMETHEUS, please cite the release you used."
 title: "PROMETHEUS: replica-exchange molecular dynamics for residue-level models of disordered proteins"
 type: software
 version: 0.1.0
+doi: 10.5281/zenodo.24972350
 date-released: 2026-12-08
 license: MIT
 repository-code: "https://github.com/hoanglinh221191/prometheus-public"
